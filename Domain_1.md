@@ -239,7 +239,7 @@ E.g:
 - Get approval from the change control board
 - Get end-user acceptance after the change is complete
 
-# Technical change management 
+# Technical change management *(Re-Watch the video)
 - Technical change management refers to the implementation of the change management discussed in the previous points
 - Change management is often concerned with what needs to change and technical change is who will implement the change management
 
