@@ -268,6 +268,12 @@ E.g:
 - Encryption is very important for protecting data on storage devices.
 
 ## Database encryption 
+- Database encryption is protecting stored and transmitted data
+- Transparent encryption:
+  - Encrypting all database information with a symmetric key
+- Record level encryption:
+  - Encrypt individual columns
+  - Use separate symmetric keys
 - It is important not to encrypt everything in the database only sensitive content
 
 ## Transport encryption
@@ -276,7 +282,8 @@ E.g:
 - VPN (Encrypts all data transmitted over the network)
 
 ## Encryption algorithms
-- The formula used to encrypt and decrypt
+- For both sides to have a successful encryption and decryption an encryption algorithm is used.
+- Encryption algorithm is formula used to encrypt and decrypt
 - It is important for both parties to use the same encryption algorithm
 
 ## Cryptographic keys
