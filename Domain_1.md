@@ -261,6 +261,7 @@ E.g:
 - Building both the public and the private key at the same time
 
 ## Key escrow
+- This when a third party holds your decryption keys
 - When dealing with a single person who happens to have their own public and private key pair, it is up to the individual to manage those
 
 # Encrypting Data 
