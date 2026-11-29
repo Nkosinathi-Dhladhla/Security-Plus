@@ -246,10 +246,10 @@ E.g:
 # Public Key Infrastructure (PKI)
 - Refers to policies, procedures, hardware, software, people that is responsible for creating, distributing, managing, storing, revoking, and performing other processes associated with digital certificates
 
-## Symmetric encryption
+### Symmetric encryption
 - Means that anytime you decrypt something you use the same key that you used to encrypt that information (A single, shared key)
 
-## Asymmetric encryption
+### Asymmetric encryption
 - Means that you use two different keys to encrypt and decrypt
 - when creating these keys you will assign one of them as the private key and the other as a public key
 - Private key:
@@ -257,17 +257,17 @@ E.g:
 - Public key
   - The public key is the one that anyone has access to. Anyone can see or use this key
  
-## The key pair
+### The key pair
 - Building both the public and the private key at the same time
 
-## Key escrow
+### Key escrow
 - This when a third party holds your decryption keys
 - When dealing with a single person who happens to have their own public and private key pair, it is up to the individual to manage those
 
 # Encrypting Data 
 - Encryption is very important for protecting data on storage devices.
 
-## Database encryption 
+### Database encryption 
 - Database encryption is protecting stored and transmitted data
 - Transparent encryption:
   - Encrypting all database information with a symmetric key
@@ -276,20 +276,37 @@ E.g:
   - Use separate symmetric keys
 - It is important not to encrypt everything in the database only sensitive content
 
-## Transport encryption
+### Transport encryption
 - Protect data traversing the network
 - Encryption in the application
 - VPN (Encrypts all data transmitted over the network)
 
-## Encryption algorithms
+### Encryption algorithms
 - For both sides to have a successful encryption and decryption an encryption algorithm is used.
 - Encryption algorithm is formula used to encrypt and decrypt
 - It is important for both parties to use the same encryption algorithm
 
-## Cryptographic keys
+### Cryptographic keys
 - You have to have a proper key in encryption and decryption
 - That key is what determines the output
 
-## Key lengths
+### Key lengths
 - Larger keys tend to be more secure
 - 128-bit or larger symmetric keys are commons
+
+# Key Exchange 
+- Encrypting a large amount of data over the internet will bring up a logistical challenge. How do you share that encryption key between those two people without physically transferring that encryption key medium like the internet. This can be done in one of the following ways:
+- **Out-of-band key exchange**
+  - Don't send the symmetric key over the network
+  - Telephone, courier, in-person
+ 
+- ***In-band key exchange**
+  - It's on the network
+  - Protect the key with additional encryption mechanisms e.g: Use an asymmetric encryption to deliver a symmetric key. Send that symmetric key to a third party, and they can decrypt it to obtain the symmetric key.
+  - This will allow us to securely transfer the encryption keys through the network
+- This is something commonly done for keys that may only be used for a short period of time
+
+- **Sharing a symmetric key using asymmetric encryption**
+  - Client encrypts a random (symmetric) key with a server's public key
+  - The server decrypts this shared key and uses it to encrypt data
+  - This is the session key 
