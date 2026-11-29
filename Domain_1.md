@@ -310,3 +310,37 @@ E.g:
   - Client encrypts a random (symmetric) key with a server's public key
   - The server decrypts this shared key and uses it to encrypt data
   - This is the session key 
+
+# Encryption Technologies
+### Trusted Platform Module (TPM) 
+- If you were to look at a modern motherboard you would find a chip or subsystem called TPM
+- A TPM is hardware that is designed to provide cryptographic functions to the computer
+- **Persistent Memory**
+  - Keys created and burned into this TPM, unique only to this machine
+
+- **Versatile Memory**
+  - You can have the TPM create and store those keys within the system
+  - This can also securely store the keys on the local machine
+  - This is password protected
+- TPM provides encryption function for a single device
+- If you want to provide encryption for thousands of devices, Hardware Security Module (HSM) can be used
+
+### Hardware Security Module
+  - Used in large environments
+  - Usually clustered together with a redundant power supply
+  - Many of these have a separate plugin card or separate hardware that can connect to the HSM
+  - This is also designed to securely store keys
+ 
+#### Key management system
+- This is used to manage all of these keys
+- This management system can be run On-premises or on the cloud
+- Often provided as third-party software
+
+#### Keeping data private
+- One of the ways to provide privacy of data is through the secure enclave
+- **Secure enclave**
+  - A protected area for our secrets
+  - This is a separate processor who's primary goal is to keep data secure and private
+  - Has its own boot ROM
+  - Monitors the system boot process
+  - Real-time memory encryption
