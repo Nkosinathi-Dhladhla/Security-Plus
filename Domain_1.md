@@ -125,6 +125,7 @@ E.g:
 - Provide non-repudiation (Make sure that the data that was sent is not fake, in other words its making sure that the data comes from the condescending party).
 - Sign with the private key that is only known to the person who is sending the data.
 - A public key is used to verify the private key. This verifies that the information received is not only the same as what was sent but we know that it had to be sent by the person who provided the digital signature.
+- You share the public key openly to encrypt data or verify signatures, while keeping the private key secret to decrypt data or create signatures
 
 ### Creating a digital signature:
 - Think of a conversation between Alice and Bob
