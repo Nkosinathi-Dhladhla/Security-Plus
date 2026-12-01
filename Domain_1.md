@@ -248,6 +248,7 @@ E.g:
 
 # Public Key Infrastructure (PKI)
 - Refers to policies, procedures, hardware, software, people that is responsible for creating, distributing, managing, storing, revoking, and performing other processes associated with digital certificates
+- In simpler terms it is a digital trust system that proves who or what you are interacting with online and keeps your data private
 
 ### Symmetric encryption
 - Means that anytime you decrypt something you use the same key that you used to encrypt that information (A single, shared key)
