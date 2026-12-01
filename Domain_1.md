@@ -178,6 +178,7 @@ E.g:
 
 ## Ways to start implementing zero trust within a network
 ### Planes of operation
+- planes of operation are logical separations that divide device or system functions by role. Separating these functions improves speed, security, scalability, and reliability.
 - Taking security devices and breaking them to smaller components
 - Data Plane:
    - The Part of the device performing the security process
