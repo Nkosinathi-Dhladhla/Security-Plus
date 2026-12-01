@@ -224,6 +224,7 @@ E.g:
 - If someone gains access to the files you may want to have alerts
 
 ### Honeytokens 
+- A honeytoken is a fake, realistic piece of digital data planted inside a system or network to detect unauthorized access. Because legitimate users and normal workflows never use it, any interaction with a honeytoken triggers a high-confidence security alert.
 - A piece of information or credential that can alert defenders when its used
 - Tracks the malicious actors
 
