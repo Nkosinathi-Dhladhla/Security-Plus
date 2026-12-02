@@ -348,3 +348,30 @@ E.g:
   - Has its own boot ROM
   - Monitors the system boot process
   - Real-time memory encryption
+ 
+# Obfuscation
+- Obfuscation is a process where you take something easy to understand and make it difficult to understand
+- Hiding information in plain sight
+
+### Steganography
+- One of the ways Obfuscation is used is through steganography. This is when information is hidden inside an image
+
+#### Common steganography techniques
+- Information can be hidden in network traffics
+  - Embed messages in TCP packets
+- Use an image
+- Invisible watermarks
+  - Yellow dots on printers
+- Audio steganography
+  - Similar to image steganography but the info is hidden in an audio
+- Video steganography
+  - Similar to image but hidden in the video
+ 
+### Tokenization
+- This is a popular form of obfuscation. This is taking sensitive data and replace it with a token
+  - E.g: SSN 266-12-1112 is now 691-61-8539
+- This isn't encryption or hashing. The original data and token are not mathematically related. 
+
+### Data masking
+- This is another type of data obfuscation where you hide some of the original data using an asterisk.
+  - E.g: ************2512
