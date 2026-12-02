@@ -395,3 +395,12 @@ E.g:
 - Proves non-repudiation
 - The digital signature is signed using a private key
 - A public key is used to verify the digital signature
+
+# Blockchain Technology
+- Often described as a distributed ledger. It is used to keep track of transactions
+- Everyone participating on a blockchain can maintain the ledger
+
+### Practical applications:
+- Payment processing
+- Digital identification
+- Digital voting 
