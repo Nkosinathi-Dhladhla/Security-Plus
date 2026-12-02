@@ -375,3 +375,23 @@ E.g:
 ### Data masking
 - This is another type of data obfuscation where you hide some of the original data using an asterisk.
   - E.g: ************2512
+ 
+# Hashing and Digital signature
+### Hashes
+- A hash is used to represent data as a short string of text
+- This cryptographic hash is not encryption. You cannot recreate the data if the only thing you have is the hash. Just as how you cannot recreate a person if all you have is their fingerprint
+- A hash can be used to verify that a document downloaded is the same as the original
+- These hashes can also be used to create a digital signature
+
+#### Collision
+- Different inputs should never create the same hash. If they do then its a collision
+- MD5 has a collision problem so it is not advised to be used
+
+### Adding some salt
+- A password is protected using a hash. Additional information is added on the password to make it more difficult to brute force. This additional information is called salt
+
+### Digital signature
+- Hashes are also used to create something we call a digital signature. A digital signature is very similar to a signature you might use on any other document. But this one is a digital version that proves that the message received was not changed during the process of sending the message to you.
+- Proves non-repudiation
+- The digital signature is signed using a private key
+- A public key is used to verify the digital signature
