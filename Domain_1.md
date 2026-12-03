@@ -403,4 +403,26 @@ E.g:
 ### Practical applications:
 - Payment processing
 - Digital identification
-- Digital voting 
+- Digital voting
+
+# Certificates (Re-wacth video later)
+- A digital certificate is a file that contains both a public key and digital signature
+- A digital signatures adds trust
+
+### What is in a digital certificate 
+- X.509 (Standard format)
+- Certificate details:
+  - Serial number
+  - Version
+  - Signature Algorithm
+  - Issuer
+  - Name of cert holder
+  - Public key
+  - Extensions
+  - And more...
+ 
+### Root of trust 
+- This is an inherently trusted component
+
+### Third party certificate authorities
+- This process that a browser uses to trust a website is built in to the browser 
