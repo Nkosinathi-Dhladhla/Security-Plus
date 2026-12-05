@@ -1,1 +1,58 @@
+# Threat actors
+- A threat actor is the cause of an event that has an impact on the safety of another entity
+- The actions that they take often have an impact on others
 
+### Attributes of threat actors
+- Internal/external
+  - Sometimes the threat actors can be from inside the organization. Sometimes they are outside the organization
+- Resources/funding
+  - If the threat actor does not have money they may have limited access to resources. If they have a large amount of money available they can provide a number of different attacks
+- Level of sophistication/capability
+  - Blindly runs scripts or automated vuln scans
+  - Can write their own attacks/scripts
+
+### Motivations of threat actors
+- Financial gain
+- Revenge
+- Blackmail
+- Disruption/chaos
+
+### Different threat actors
+#### Nation states
+- External entity (Government and national security)
+- Many possible motivations:
+  - Data exfiltration
+  - Revenge
+  - Disruption
+  - War
+ 
+#### Unskilled attackers
+- Attackers that run scripts without any knowledge of what is really happening
+- Motivated by the hunt
+  - Disruption
+  - Data exfilration
+- Can be internal or external but usually external
+- Limited resources and no formal funding
+
+#### Hacktivist 
+- A hacker motivated by politics
+- Often an external entity
+- They perform very specific hacks
+- DoS, web site defacing, private document release
+
+#### Insider threat
+- Motivated by revenge or financial gain
+- They use the organizations resources against themselves
+- The insider knows what to hit because attacks can be directed at vulnerable systems
+
+#### Organized crime
+- Professional criminals motivated by money
+- Almost always an external entity
+- They usually have structure. One person hacks, the other manages the exploits, another sells the data
+
+#### Shadow IT 
+- Within the organization and works around the existing policies and procedures of the IT department
+- Builds their own infrastructure
+
+## Summary of threat actors:
+<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/1b6f88d9-5ed5-427f-bc95-263986e49c0a" />
