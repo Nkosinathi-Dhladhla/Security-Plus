@@ -57,3 +57,35 @@
 
 ## Summary of threat actors:
 <img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/1b6f88d9-5ed5-427f-bc95-263986e49c0a" />
+
+
+# Common Threat Vectors
+### Threat vector
+- A threat vector is a method used by an attacker to gain access to your systems
+
+### Common places of threat vectors
+#### Message-based vectors
+- Email: Malicious links in an email which leads you to a malicious site
+- SMS: Attacks can also occur in an SMS directly in a text message
+- Phishing attacks: Links in an email, links send via text
+- Social engineering attacks
+
+#### Image-based vectors
+- It is more difficult to identify the threat in an image
+- Some image formats can be a threat:
+  - The SVG format
+  - XML
+- An attacker can inject code within the image
+
+#### File-based vectors
+- Files that we run on our systems can be a potential threat
+  - Adobe PDF
+  - ZIP/RAR files
+  - Microsoft office
+ 
+#### Voice call vectors 
+- Vishing (Phishing over the phone)
+- Spam over IP
+
+#### Removable device vectors 
+- Get around the firewall n  
