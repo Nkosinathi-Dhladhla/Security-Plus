@@ -1,5 +1,6 @@
 # Threat actors
 - A threat actor is the cause of an event that has an impact on the safety of another entity
+- In simple terms, threat actor refers to a person, organization, or group responsible for causing/attempting to cause harm in a system.  
 - The actions that they take often have an impact on others
 
 ### Attributes of threat actors
