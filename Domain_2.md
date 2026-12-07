@@ -103,7 +103,7 @@
 
 #### Open service ports
 - When you install a web server to a data center, there are a number of open ports available to provide services to the network.
-- Most network-based services connect over a TCP or UD (An "open" port)
+- Most network-based services connect over a TCP or UDP (An "open" port)
 
 #### Default credentials
 - Most devices have default usernames and passwords
