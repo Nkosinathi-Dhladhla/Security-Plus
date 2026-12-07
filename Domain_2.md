@@ -112,3 +112,7 @@
  
 #### Supply chain vectors
 - This allows a third party to gain access to infrastructure by writing inside existing equipment being installed 
+
+# Phishing 
+- Phishing is a term used to describe social engineering that use communication methods to make you think something is real when it is not.
+- Often delivered by email, text, etc.
