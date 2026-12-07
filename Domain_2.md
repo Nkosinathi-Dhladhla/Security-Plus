@@ -91,4 +91,24 @@
 - Get around the firewall using USB flash drives
 
 #### Vulnerable software vectors
-- 
+- There's often many security vulnerabilities within a software. If the attackers find a vulnerability first, they might gain unauthorized access on the system and affect all the connected clients
+
+#### Unsupported system vectors
+- Patching is an important prevention tool
+
+#### Unsecure network vectors
+- The attackers know that your network creates a digital highway that allows them to move freely within the system
+- This provides ease of access for the attackers
+- E.g: If you have a wireless structure, make sure you are using the latest security protocols
+
+#### Open service ports
+- When you install a web server to a data center, there are a number of open ports available to provide services to the network.
+- Most network-based services connect over a TCP or UD (An "open" port)
+
+#### Default credentials
+- Most devices have default usernames and passwords
+- You can find default credentials in the following website:
+  - https://www.routerpasswords.com
+ 
+#### Supply chain vectors
+- This allows a third party to gain access to infrastructure by writing inside existing equipment being installed 
