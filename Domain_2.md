@@ -88,4 +88,7 @@
 - Spam over IP
 
 #### Removable device vectors 
-- Get around the firewall n  
+- Get around the firewall using USB flash drives
+
+#### Vulnerable software vectors
+- 
