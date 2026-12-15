@@ -116,3 +116,15 @@
 # Phishing 
 - Phishing is a term used to describe social engineering that use communication methods to make you think something is real when it is not.
 - Often delivered by email, text, etc.
+
+# Impersonation 
+- When an attacker pretends to be someone that they are not
+
+### Goals of the attacker:
+#### Eliciting information
+- Extracting information from the victim
+- This is often seen with vishing (Voice phishing)
+
+#### Identity fraud
+- When an attacker pretends to be you using your private information
+- For example: An attacker uses your information to open up a credit card under your name and purchase things using that credit card
