@@ -128,3 +128,11 @@
 #### Identity fraud
 - When an attacker pretends to be you using your private information
 - For example: An attacker uses your information to open up a credit card under your name and purchase things using that credit card
+
+# Other Social Engineering attacks
+### Misinformation/disinformation
+- Disseminate factually incorrect information 
+- Contains factually incorrect information to confuse a group of people
+
+### Brand impersonation
+- Pretend to be a well-known brand  (Coca-cola, McDonalds, Apple)
