@@ -136,3 +136,15 @@
 
 ### Brand impersonation
 - Pretend to be a well-known brand  (Coca-cola, McDonalds, Apple)
+
+# Memory Injections
+- Software that runs in the computer runs in the memory
+- Malware needs memory in order to run/operate
+- Memory contains processes such as DLLs, Threads, Buffers
+- Malware runs in its own process
+
+### DLL Injection 
+- Dynamic-link library
+- It is a type of executable on the system that many applications can use
+- Attackers inject a path to a malicious DLL
+- This is one of the most popular memory injection methods
