@@ -148,3 +148,40 @@
 - It is a type of executable on the system that many applications can use
 - Attackers inject a path to a malicious DLL
 - This is one of the most popular memory injection methods
+
+# Buffer Overflows
+- A buffer overflow attack happens when a program writes more data into a fixed-size memory space (a buffer) than it can hold, spilling into neighboring memory to crash the app, leak data, or run malicious code
+- Think of a buffer like a 10-cup pitcher: if you pour 15 cups of water into it, the extra 5 cups spill onto the counter. In software, that "counter" is adjacent memory holding variables, pointers, or instructions
+
+# Race Conditions
+- When two events happen at the same time in the application and the application does not take into account that these two conditions are operating simultaneously.
+
+### A common type of race condition:
+**Time-of-check to time-of-use attack (TOCTOU)**
+- The application checks the system to retrieve information then perform a function. But sometimes a different process occurs behind the scenes between the time info was retrieved and a function was performed.
+
+# Malicious Updates 
+- Always keep the operating systems updated. This helps to avoid any type of vulnerabilities
+- Make sure the sources are trusted
+
+# Operating system vulnerabilities
+- An operating system is a foundational computing platform
+- OS's are complex which means there's more opportunities for vulnerabilities
+- vulnerabilities are there, we just have not found them yet
+- To avoid any vulnerabilities always update your system and have a fallback plan
+
+# SQL injection 
+- SQL injection is when an attacker puts their own code into into information that is input to the application.
+- SQLi allows the attacker to put their own SQL requests into an existing application.
+
+ # Cross-site scripting (XSS)
+ - One of the most common web app vulnerabilities.
+ - XSS commonly uses Javascript
+
+### Non-persistent/reflected attack
+- This is when a third party website is configured in a way that allows scripts
+
+### Persistent XSS attack
+- When an attacker posts a message that includes a payload on a social media site.
+- No specific target its all viewers to the page
+- Everyone who views the message can have it posted to their page 
