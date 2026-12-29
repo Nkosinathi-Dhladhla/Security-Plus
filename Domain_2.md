@@ -138,6 +138,7 @@
 - Pretend to be a well-known brand  (Coca-cola, McDonalds, Apple)
 
 # Memory Injections
+- Memory injection most commonly refers to a cybersecurity technique where code or data is written directly into the RAM of a running program so it executes inside that trusted process—helping attackers evade disk-based antivirus and inherit the host's permissions.
 - Software that runs in the computer runs in the memory
 - Malware needs memory in order to run/operate
 - Memory contains processes such as DLLs, Threads, Buffers
