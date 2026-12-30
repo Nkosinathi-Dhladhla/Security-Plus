@@ -189,4 +189,44 @@
 
 # Hardware vulnerabilities
 - Hardware is a device that has an operating system running in it.
+- Since these devices are connected to a network, they have a potential security risk
 - This means that hardware systems could potentially have vulnerabilities
+
+### Firmware 
+- Firmware is the software/operating system running inside a hardware
+
+### End of life
+- Sometimes the manufacturer of these devices will inform you when a device is no longer able to be updated 
+- End of Life (EOL)
+  - Manufacturer stops selling a product but may continue supporting the product
+- End of service life (EOSL)
+  - Manufacturer stops selling a product and support is no longer available for the product
+
+### Legacy platforms
+- Legacy platforms referrers to devices that remained installed for a long time.
+- Older operating systems, applications, middleware
+- May require additional security protections
+
+# Virtualization Vulnerabilities
+- Virtual machines can appear anywhere and be built with different configurations
+- VM has its own CPU, Storage, memory
+
+### VM escape protection
+- Allows the attacker to jump from one virtual machine to another on the same hypervisor
+
+# Cloud specific vulnerabilities
+- Many companies are using the cloud, which means they store data in the cloud
+- Which is why it is important to find ways to maintain security for all of these cloud based applications.
+
+### Attack the service
+- Denial of Service (Dos)
+- Authentication bypass (Take advantage of weak or faulty authentication)
+- Directory traversal (Faulty configurations put data at risk)
+- Remote code execution (Take advantage of unpatched systems)
+
+### Attack the application
+- Applications also have to be patched
+- Application vulnerabilities include:
+   - Log4j and Spring Cloud Function
+   - XSS
+   - SQLi
