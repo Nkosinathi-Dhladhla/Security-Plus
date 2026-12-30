@@ -186,3 +186,7 @@
 - When an attacker posts a message that includes a payload on a social media site.
 - No specific target its all viewers to the page
 - Everyone who views the message can have it posted to their page 
+
+# Hardware vulnerabilities
+- Hardware is a device that has an operating system running in it.
+- This means that hardware systems could potentially have vulnerabilities
